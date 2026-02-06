@@ -3,7 +3,7 @@
 set -e
 
 clear
-echo "=== Panel Installer By Wandbing ==="
+echo "=== Panel Installer By devaru007 ==="
 echo ""
 echo "Choose a panel to install:"
 echo "1. Skyport Panel"
